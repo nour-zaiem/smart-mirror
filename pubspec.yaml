@@ -1,0 +1,65 @@
+name: pfe
+description: "Smart Mirror Flutter Project"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  provider: ^6.1.5+1
+  shared_preferences: ^2.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/mirroir.png
+    - assets/images/fille.png
+    - assets/images/homme.png
+    - assets/images/achat.png
+    - assets/images/budget.png
+    - assets/images/cuisine.png
+    - assets/images/cuisineF.png
+    - assets/images/armoire.png
+    - assets/images/meteo.png
+    - assets/images/sante.png
+    - assets/images/securite.png
+    - assets/images/agenda.png
+    - assets/images/achatH.png
+    - assets/images/budgetH.png
+    - assets/images/cuisineH.png
+    - assets/images/armoireH.png
+    - assets/images/meteoH.png
+    - assets/images/santeH.png
+    - assets/images/securiteH.png
+    - assets/images/agendaH.png
+    - assets/images/fromage.png
+    - assets/images/lait.png
+    - assets/images/poulet.png
+    - assets/images/abricot.png
+    - assets/images/banane.png
+    - assets/images/cerise.png
+    - assets/images/citron.png
+    - assets/images/fraise.png
+    - assets/images/orange.png
+    - assets/images/peche.png
+    - assets/images/poire.png
+    - assets/images/pomme.png
+    - assets/images/raisin.png
+    - assets/images/tomate.png
+    - assets/images/lasagne.png
+    - assets/images/viande.png
+    - assets/images/jus.png
+    - assets/images/pain.png
+    - assets/images/thon.png
+    - assets/images/pharma.png
+    - assets/images/eau.png
+   
